@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Cifras do Louvor</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    background: #020617;
+    box-shadow: 0px 0px 10px #0ea5e9;
+}
+
+.container {
+    padding: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 12px;
+    font-size: 18px;
+    background: #0ea5e9;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+.cifra {
+    display: none;
+}
+
+.voltar {
+    background: #22c55e;
+}
+
+pre {
+    font-family: "Courier New", monospace;
+    font-size: 17px;
+    line-height: 1.6;
+    white-space: pre;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+🎹 Cifras do Louvor
+</header>
+
+<div class="container" id="menu">
+
+<button onclick="mostrarCifra('musica1')">
+Fui Comprado
+</button>
+
+<button onclick="mostrarCifra('musica2')">
+Harpa 432 — Consagro ao Senhor
+</button>
+
+</div>
+
+<!-- MUSICA 1 -->
+
+<div class="container cifra" id="musica1">
+
+<button class="voltar" onclick="voltarMenu()">
+⬅ Voltar
+</button>
+
+<h2>Fui Comprado</h2>
+
+<pre>
+
+Intro:
+B   Bm   B   D#m   E   Bm
+
+
+     B
+Não me deixarei dominar pelo pecado
+
+B                       E
+Todas as coisas me são lícitas,
+        B             
+mas nem tudo me convém
+
+B7    D#m        E                
+  Sou templo e morada do
+  
+           B
+  Espírito Santo
+
+       C#m
+Ele habita em mim
+
+    B               E   
+Não me deixarei dominar
+
+        E   Esus2 B  G#/C
+pelo pecado
+
+
+REFRÃO:
+
+        G#           C#           
+Fui comprado pelo o sangue
+
+      G#/C
+de Jesus
+
+        G#           C#
+Não me vendo, não me rendo
+
+         G#/c
+ao mundo não
+
+        G#                C#
+Fui comprado, o preço foi alto
+
+          C#/F#   C#     F#/C#
+Quando Jesus seu sangue derramou
+
+
+INSTRUMENTAL:
+G#   D#   E   B   F#
+
+
+PONTE:
+
+     D#m        E             
+Sou templo e morada
+
+            B
+do Espírito Santo
+
+       E
+Ele habita em mim
+
+    B                E 
+Não me deixarei dominar
+
+        E     B  G#/C
+pelo pecado
+
+
+REFRÃO:
+
+        G#           C#         
+Fui comprado pelo o sangue
+
+     G#/C
+de Jesus
+
+        G#           C#
+Não me vendo, não me rendo
+
+         G#/C
+ao mundo não
+
+        G#                C#
+Fui comprado, o preço foi alto
+
+         C#/F#   C#     F#/C#
+Quando Jesus seu sangue derramou
+
+</pre>
+
+</div>
+
+<!-- MUSICA 2 -->
+
+<div class="container cifra" id="musica2">
+
+<button class="voltar" onclick="voltarMenu()">
+⬅ Voltar
+</button>
+
+<h2>Harpa 432 — Consagro ao Senhor (Medley)</h2>
+
+<pre>
+
+  B              C#m
+  Minha vida seja assim
+
+  F#  G#           A#
+  Consagrada a Ti Senhor
+
+  B     B7            E
+  Possas sempre Tu por mim
+
+  C#m  E      F#   B  B7
+  Operar o Teu amor
+
+  E                     B
+  A minh'alma lava Salvador
+
+  C#m                   G#        
+  No Teu sangue puro carmezim
+
+
+  B         B7     E     Em
+  Minha vida toma para ser Senhor
+
+  C#m F#          B
+  Tua para sempre sim
+
+</pre>
+
+</div>
+
+<script>
+
+function mostrarCifra(id) {
+
+document.getElementById("menu").style.display = "none";
+
+document.getElementById(id).style.display = "block";
+
+}
+
+function voltarMenu() {
+
+document.getElementById("menu").style.display = "block";
+
+document.getElementById("musica1").style.display = "none";
+
+document.getElementById("musica2").style.display = "none";
+
+}
+
+</script>
+
+</body>
+</html>
